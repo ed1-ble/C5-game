@@ -46,7 +46,21 @@ make
 For Windows, use [WSL2](https://learn.microsoft.com/en-us/windows/wsl/):
 ```bash
 wsl --install
-# Then follow Linux instructions inside WSL
+
+# Install a Linux distro, e.g. Ubuntu
+wsl.exe --install -d Ubuntu
+
+# Launch Ubuntu WSL
+wsl -d Ubuntu
+
+# Install required packages
+sudo apt update && sudo apt install -y g++ make
+
+# Then, follow the steps above for cloning the Git repo and building
+git clone https://github.com/ed1-ble/C5-game
+cd C5-game
+make
+./game
 ```
 ## Description
 

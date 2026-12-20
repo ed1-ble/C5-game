@@ -136,7 +136,7 @@ Bug 2: UI Bug - Unwanted commas between each cards
 
 - Every 1 round is 10 turns, previously used the wrong terminology
 
-- Multiple winners can now be shown if their catfaces collected are the same and are the least amount. Previously, this edge case was
+- Multiple winners and leading players can now be shown if their catfaces collected are the same and are the least amount. Previously, this edge case was
     not possible.
 
 - 1 bug patched where the deck of cards could potentially run out when there are too many players and too many rounds played,
